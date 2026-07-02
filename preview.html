@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reali Gomez Elite — Preview</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="page">
+<div class="gradient-bg"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<header class="header scrolled" id="header">
+  <div class="container header-inner">
+    <a href="#" class="logo">Reali Gomez</a>
+    <nav class="nav">
+      <a href="#home" class="active" data-i18n="nav-home">Home</a>
+      <a href="#results-preview">Results</a>
+      <a href="#contact-preview">Contact</a>
+      <a href="#" id="langSwitch" style="padding:10px 14px;font-size:11px;font-weight:600;letter-spacing:1px;color:var(--text3)">ES</a>
+      <a href="#" class="btn btn-primary" style="padding:10px 24px;font-size:11px">Join Now</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-bg"><img src="assets/images/4722377.jpg" alt=""></div>
+  <div class="hero-content">
+    <span class="tag" style="margin-bottom:16px">Online Coaching</span>
+    <h1><span>Train</span> <span class="outline">Smarter.</span><br><span class="highlight"><span id="typewriterText"></span></span><span class="cursor">|</span></h1>
+    <p style="font-size:clamp(1rem,1.3vw,1.1rem);color:var(--text2);max-width:550px;margin-bottom:32px">1-on-1 coaching based on exercise science, personalized nutrition, and real accountability.</p>
+    <div class="btns">
+      <a href="#booking" class="btn btn-primary" style="min-width:180px">Free Call</a>
+      <a href="#pricing" class="btn btn-outline" style="min-width:180px">View Programs</a>
+    </div>
+  </div>
+</section>
+
+<section class="strip">
+  <div class="strip-inner">
+    <div class="strip-item"><div class="number" data-count-to="500">0</div><div class="lbl">Clients Coached</div></div>
+    <div class="strip-item"><div class="number" data-count-to="12">0</div><div class="lbl">Years Experience</div></div>
+    <div class="strip-item"><div class="number" data-count-to="98">0</div><div class="lbl">Success Rate</div></div>
+    <div class="strip-item"><div class="number" data-count-to="50">0</div><div class="lbl">Avg Lbs Lost</div></div>
+  </div>
+</section>
+
+<div class="marquee">
+  <div class="marquee-track">
+    <div class="marquee-item"><span class="dot"></span> Transform Your Body <span class="dot"></span> Build Real Strength <span class="dot"></span> Change Your Life <span class="dot"></span> No Excuses <span class="dot"></span> Results Driven</div>
+    <div class="marquee-item"><span class="dot"></span> Transform Your Body <span class="dot"></span> Build Real Strength <span class="dot"></span> Change Your Life <span class="dot"></span> No Excuses <span class="dot"></span> Results Driven</div>
+  </div>
+</div>
+
+<section class="section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual">
+        <div class="about-frame"><div class="about-img"><img src="assets/images/friend-4k.jpg" alt="Reali Gomez" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0"></div></div>
+        <div class="about-floating"><strong>8+</strong> <span>Years<br>Coaching</span></div>
+      </div>
+      <div>
+        <div class="label"><i class="fa-solid fa-dumbbell"></i> About Me</div>
+        <h2 class="title">Your<br>Transformation<br><span class="gradient">Starts Here</span></h2>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;max-width:480px">I'm Reali Gomez — a certified strength and nutrition coach. I've helped 500+ clients transform their bodies and their lives. Every program is custom-built around your goals, your schedule, and your life.</p>
+        <div style="margin-top:32px;display:flex;gap:10px;flex-wrap:wrap">
+          <span class="badge badge-accent">✓ Custom Programs</span>
+          <span class="badge badge-subtle">Nutrition Coaching</span>
+          <span class="badge badge-subtle">Daily Support</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" id="pricing">
+  <div class="container" style="text-align:center">
+    <div class="label" style="margin:0 auto 20px"><i class="fa-solid fa-tag"></i> Pricing</div>
+    <h2 class="title">Choose Your<br><span class="gradient">Weapon</span></h2>
+    <p style="color:var(--text2);font-size:15px;max-width:500px;margin:0 auto 16px">Pick the plan that fits your goals. All include custom coaching and direct access to me.</p>
+    <div class="pricing-grid stagger">
+      <div class="pricing-card">
+        <div class="pricing-icon"><i class="fa-solid fa-laptop"></i></div>
+        <h3>Online</h3>
+        <p class="desc">Full custom program via app. Macros, workouts, weekly check-ins.</p>
+        <div class="price"><span class="amt">$97</span> <span class="per">/month</span></div>
+        <ul><li>Custom workout plan</li><li>Personalized macros</li><li>Weekly check-ins</li><li>App access</li><li>Email support</li></ul>
+        <a href="#" class="btn btn-primary btn-block">Get Started</a>
+      </div>
+      <div class="pricing-card featured">
+        <div class="pricing-icon"><i class="fa-solid fa-crown"></i></div>
+        <h3>Premium</h3>
+        <p class="desc">Everything in Online plus daily chat, form checks, and meal plans.</p>
+        <div class="price"><span class="amt">$197</span> <span class="per">/month</span></div>
+        <ul><li>Everything in Online</li><li>Daily chat access</li><li>Form review</li><li>Custom meal plans</li><li>Priority support</li></ul>
+        <a href="#" class="btn btn-primary btn-block">Get Started</a>
+      </div>
+      <div class="pricing-card">
+        <div class="pricing-icon"><i class="fa-solid fa-bolt"></i></div>
+        <h3>Elite</h3>
+        <p class="desc">12-week intensive. Daily coaching, video calls, full lifestyle overhaul.</p>
+        <div class="price"><span class="amt">$497</span> <span class="per">/one-time</span></div>
+        <ul><li>Everything in Premium</li><li>Weekly video calls</li><li>Full lifestyle audit</li><li>Supplement guide</li><li>24/7 direct line</li></ul>
+        <a href="#" class="btn btn-primary btn-block">Get Started</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="text-align:center">
+  <div class="container">
+    <div class="label" style="margin:0 auto 20px"><i class="fa-solid fa-star"></i> Testimonials</div>
+    <h2 class="title">What My<br><span class="gradient">Clients Say</span></h2>
+    <div class="testimonials-grid stagger">
+      <div class="testimonial-card"><div class="testimonial-stars">★★★★★</div><p class="testimonial-text">"Reali completely changed my relationship with fitness. I've never felt stronger or more confident in my life."</p><div class="testimonial-author"><div class="testimonial-avatar"><i class="fa-solid fa-user"></i></div><div><div class="testimonial-name">Mike R.</div><div class="testimonial-role">Lost 32 lbs</div></div></div></div>
+      <div class="testimonial-card"><div class="testimonial-stars">★★★★★</div><p class="testimonial-text">"The 1-on-1 coaching is worth every penny. My strength numbers went through the roof in just 8 weeks."</p><div class="testimonial-author"><div class="testimonial-avatar"><i class="fa-solid fa-user"></i></div><div><div class="testimonial-name">Sarah K.</div><div class="testimonial-role">+15 lbs muscle</div></div></div></div>
+      <div class="testimonial-card"><div class="testimonial-stars">★★★★★</div><p class="testimonial-text">"Finally a coach who actually listens. My program fits my schedule and the results speak for themselves."</p><div class="testimonial-author"><div class="testimonial-avatar"><i class="fa-solid fa-user"></i></div><div><div class="testimonial-name">James T.</div><div class="testimonial-role">Lost 28 lbs</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" id="booking">
+  <div class="container" style="text-align:center">
+    <div class="label" style="margin:0 auto 20px"><i class="fa-solid fa-calendar"></i> Book a Call</div>
+    <h2 class="title">Schedule Your<br><span class="gradient">Free Call</span></h2>
+    <p style="color:var(--text2);margin-bottom:40px">No commitment. Just a conversation about your goals.</p>
+    <div class="booking-steps"><div class="booking-step"><div class="num">1</div> Choose Date</div><div class="booking-step"><div class="num">2</div> Choose Time</div><div class="booking-step"><div class="num">3</div> Confirm</div></div>
+    <form id="bookingForm" style="max-width:520px;margin:0 auto;text-align:left">
+      <div class="form-row">
+        <div class="form-group"><label>Choose Date</label><input type="date" class="input" required></div>
+        <div class="form-group"><label>Choose Time</label><select class="input" required>
+          <option value="07:00">07:00</option><option value="08:00">08:00</option><option value="09:00">09:00</option>
+          <option value="10:00">10:00</option><option value="11:00">11:00</option><option value="12:00">12:00</option>
+          <option value="13:00">13:00</option><option value="14:00">14:00</option><option value="15:00">15:00</option>
+          <option value="16:00">16:00</option><option value="17:00">17:00</option><option value="18:00">18:00</option>
+          <option value="19:00">19:00</option><option value="20:00">20:00</option>
+        </select></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label>Name</label><input type="text" class="input" placeholder="Your name" required></div>
+        <div class="form-group"><label>Email</label><input type="email" class="input" placeholder="your@email.com" required></div>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Confirm Appointment</button>
+      <div class="form-message" id="bookingMsg"></div>
+    </form>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container" style="text-align:center">
+    <div class="label" style="margin:0 auto 20px"><i class="fa-solid fa-question-circle"></i> FAQ</div>
+    <h2 class="title">Frequently Asked<br><span class="gradient">Questions</span></h2>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-question">How long until I see results? <span class="faq-icon">+</span></button><div class="faq-answer">Most clients see visible changes within 4 weeks. Real transformation happens consistently over 12 weeks. You'll feel changes in your energy and strength within the first week.</div></div>
+      <div class="faq-item"><button class="faq-question">Do I need a gym membership? <span class="faq-icon">+</span></button><div class="faq-answer">Programs work for both gym and home settings. I design around whatever equipment you have available.</div></div>
+      <div class="faq-item"><button class="faq-question">Can I cancel anytime? <span class="faq-icon">+</span></button><div class="faq-answer">Absolutely. All plans are month-to-month with no contracts or cancellation fees.</div></div>
+      <div class="faq-item"><button class="faq-question">Is nutrition included? <span class="faq-icon">+</span></button><div class="faq-answer">Yes. Every program includes custom macros and meal guidance tailored to your preferences and goals.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section section-dark">
+  <div class="container">
+    <div class="label" style="margin:0 auto 20px"><i class="fa-solid fa-rocket"></i> Ready?</div>
+    <h2 class="title">Your Transformation<br><span class="gradient">Starts Today</span></h2>
+    <p style="color:var(--text2);margin-bottom:32px">Book your free call. No pressure. Just a conversation about your goals.</p>
+    <a href="#" class="btn btn-primary">Book Your Free Call <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+</section>
+
+<!-- ====== RESULTS PAGE PREVIEW ====== -->
+<section class="page-header" id="results-preview">
+  <div class="container">
+    <div class="label" style="margin:0 auto 20px"><i class="fa-solid fa-trophy"></i> Results</div>
+    <h1 class="title">Real Results.<br><span class="gradient">Real People.</span></h1>
+    <p style="color:var(--text2);max-width:500px;margin:0 auto">Real transformations from real clients. No filters. No gimmicks. Just hard work and proven methods.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="result-highlight reveal">
+      <div class="result-beforeafter">
+        <div class="result-img result-before">
+          <div class="result-label">Before</div>
+          <div class="result-placeholder"><i class="fa-solid fa-image"></i><span>Client Photo</span></div>
+        </div>
+        <div class="result-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+        <div class="result-img result-after">
+          <div class="result-label">After</div>
+          <div class="result-placeholder"><i class="fa-solid fa-image"></i><span>Client Photo</span></div>
+        </div>
+      </div>
+      <div class="result-details">
+        <h2 class="title" style="font-size:clamp(28px,4vw,42px)">Mike R. — <span class="gradient">32 lbs Lost</span></h2>
+        <p style="color:var(--text2);max-width:500px;margin:16px 0">12-week transformation with custom programming and nutrition coaching. Mike came in at 215 lbs and left at 183 lbs with measurable strength gains across all lifts.</p>
+        <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:24px">
+          <div class="result-stat"><div class="result-stat-num">32</div><div class="result-stat-lbl">Lbs Lost</div></div>
+          <div class="result-stat"><div class="result-stat-num">12</div><div class="result-stat-lbl">Weeks</div></div>
+          <div class="result-stat"><div class="result-stat-num">15%</div><div class="result-stat-lbl">Body Fat Drop</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="container" style="text-align:center">
+    <div class="label" style="margin:0 auto 20px"><i class="fa-solid fa-dumbbell"></i> Programs</div>
+    <h2 class="title">What I<br><span class="gradient">Offer</span></h2>
+    <p style="color:var(--text2);max-width:500px;margin:0 auto 48px">Every program is custom-built around your body, your goals, and your schedule.</p>
+    <div class="programs-grid">
+      <div class="program-card reveal">
+        <div class="program-icon"><i class="fa-solid fa-laptop"></i></div>
+        <h3>Online Coaching</h3>
+        <p>Custom workout programming, macro coaching, and weekly check-ins via app.</p>
+        <ul><li><i class="fa-solid fa-check"></i> Custom workout plan</li><li><i class="fa-solid fa-check"></i> Personalized macros</li><li><i class="fa-solid fa-check"></i> Weekly check-ins</li><li><i class="fa-solid fa-check"></i> Direct messaging</li></ul>
+      </div>
+      <div class="program-card reveal">
+        <div class="program-icon"><i class="fa-solid fa-utensils"></i></div>
+        <h3>Nutrition Coaching</h3>
+        <p>Complete nutrition overhaul with custom meal plans and habit coaching.</p>
+        <ul><li><i class="fa-solid fa-check"></i> Custom meal plans</li><li><i class="fa-solid fa-check"></i> Macro tracking setup</li><li><i class="fa-solid fa-check"></i> Grocery lists</li><li><i class="fa-solid fa-check"></i> Weekly adjustments</li></ul>
+      </div>
+      <div class="program-card reveal">
+        <div class="program-icon"><i class="fa-solid fa-bolt"></i></div>
+        <h3>12-Week Intensive</h3>
+        <p>Complete lifestyle transformation. Daily coaching, weekly video calls, full accountability.</p>
+        <ul><li><i class="fa-solid fa-check"></i> Everything above</li><li><i class="fa-solid fa-check"></i> Weekly video calls</li><li><i class="fa-solid fa-check"></i> Form reviews</li><li><i class="fa-solid fa-check"></i> 24/7 priority access</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="text-align:center">
+    <div class="label" style="margin:0 auto 20px"><i class="fa-solid fa-chart-line"></i> More Results</div>
+    <h2 class="title">Client<br><span class="gradient">Transformations</span></h2>
+    <div class="results-grid" style="margin-top:48px">
+      <div class="result-card reveal"><div class="result-card-placeholder"><i class="fa-solid fa-image"></i></div><div class="result-card-body"><h3>Sarah K.</h3><div class="result-metric">+15 lbs Muscle</div><p>Recomp transformation over 16 weeks. Sarah gained lean mass while dropping 4% body fat.</p></div></div>
+      <div class="result-card reveal"><div class="result-card-placeholder"><i class="fa-solid fa-image"></i></div><div class="result-card-body"><h3>James T.</h3><div class="result-metric">28 lbs Lost</div><p>James lost 28 lbs in 10 weeks while setting PRs on squat, bench, and deadlift.</p></div></div>
+      <div class="result-card reveal"><div class="result-card-placeholder"><i class="fa-solid fa-image"></i></div><div class="result-card-body"><h3>Maria L.</h3><div class="result-metric">22 lbs Lost</div><p>Post-pregnancy transformation. Maria regained her strength and confidence in 14 weeks.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== CONTACT PAGE PREVIEW ====== -->
+<section class="page-header" id="contact-preview">
+  <div class="container">
+    <div class="label" style="margin:0 auto 20px"><i class="fa-solid fa-envelope"></i> Contact</div>
+    <h1 class="title">Let's<br><span class="gradient">Talk</span></h1>
+    <p style="color:var(--text2);max-width:450px;margin:0 auto">Ready to transform? Reach out and I'll get back to you within 24 hours.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="reveal-left">
+        <div class="contact-info">
+          <div class="contact-item"><div class="contact-icon"><i class="fa-solid fa-envelope"></i></div><div><h4>Email</h4><p>coach@realigomezfitness.com</p></div></div>
+          <div class="contact-item"><div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div><div><h4>Location</h4><p>Chicago, Illinois</p></div></div>
+          <div class="contact-item"><div class="contact-icon"><i class="fa-solid fa-phone"></i></div><div><h4>Phone</h4><p>+1 (312) 555-0123</p></div></div>
+          <div class="contact-item"><div class="contact-icon"><i class="fa-solid fa-clock"></i></div><div><h4>Response Time</h4><p>Within 24 hours — usually same day</p></div></div>
+          <div class="contact-item"><div class="contact-icon"><i class="fa-solid fa-calendar-check"></i></div><div><h4>Free Call</h4><p>Book a free 15-min discovery call</p></div></div>
+          <div style="margin-top:24px"><h4 style="font-family:var(--font-head);font-size:13px;text-transform:uppercase;letter-spacing:2px;margin-bottom:16px">Follow Me</h4><div class="footer-social"><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a></div></div>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <form id="contactForm" class="glass" style="padding:40px">
+          <div style="margin-bottom:24px"><h3 style="font-family:var(--font-head);font-size:20px">Send a Message</h3><p style="color:var(--text2);font-size:14px">Tell me about yourself and your goals.</p></div>
+          <div class="form-group"><label>Name</label><input type="text" class="input" name="name" placeholder="Your name" required></div>
+          <div class="form-group"><label>Email</label><input type="email" class="input" name="email" placeholder="your@email.com" required></div>
+          <div class="form-row"><div class="form-group"><label>Goal</label><select class="input" name="goal"><option>Weight Loss</option><option>Muscle Building</option><option>Strength</option><option>General Fitness</option><option>Recomposition</option></select></div><div class="form-group"><label>Experience</label><select class="input" name="experience"><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></div></div>
+          <div class="form-group"><label>Message</label><textarea class="input" name="message" placeholder="Tell me about your goals, experience, and what you're looking for..." required></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+          <div class="form-message" id="contactMsg"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">Reali Gomez</a>
+        <p>Transform your body. Build real strength. Change your life with personalized coaching from Reali Gomez.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div><h4>Quick Links</h4><ul><li><a href="#">Home</a></li><li><a href="#">Results</a></li><li><a href="#">Contact</a></li><li><a href="#">Join Now</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="mailto:coach@realigomezfitness.com">coach@realigomezfitness.com</a></li><li><span style="color:var(--text2);font-size:14px">Chicago, Illinois</span></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Service</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 Reali Gomez. All rights reserved.</p></div>
+  </div>
+</footer>
+</div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
